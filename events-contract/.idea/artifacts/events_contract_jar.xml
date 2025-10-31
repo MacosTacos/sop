@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact name="events-contract:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/events_contract_jar</output-path>
+    <root id="root">
+      <element id="archive" name="events-contract.jar">
+        <element id="module-output" name="events-contract" />
+      </element>
+    </root>
+  </artifact>
+</component>
